@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.5](https://github.com/seuros/snapshot_machines/compare/snapshot_machines/v0.3.4...snapshot_machines/v0.3.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([54f8ff5](https://github.com/seuros/snapshot_machines/commit/54f8ff5bf1a3d93d17d4f75ba593551786a9cbd6))
+
 ## [0.3.4](https://github.com/seuros/snapshot_machines/compare/snapshot_machines/v0.3.3...snapshot_machines/v0.3.4) (2026-11-16)
 
 
